@@ -5,7 +5,7 @@ Welcome to Appo Music!
 ### Appo Music Design Documents
 
 * [MVP List](https://github.com/oriravid/Appo-Music/wiki/MVP-List)
-* Schema
-* Sample State
-* Frontend routes and components
-* Backend routes
+* [Schema](https://github.com/oriravid/Appo-Music/wiki/Schema)
+* [Sample State](https://github.com/oriravid/Appo-Music/wiki/Sample-State)
+* [Frontend Routes & Components](https://github.com/oriravid/Appo-Music/wiki/Frontend-Routes-&-Components)
+* [Backend Routes](https://github.com/oriravid/Appo-Music/wiki/Backend-Routes)
