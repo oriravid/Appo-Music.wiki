@@ -1,5 +1,3 @@
-## Temp
-
 ### Appo Music Design Documents
 
 > Appo Music Live
