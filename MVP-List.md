@@ -13,7 +13,7 @@ Appo Music is an Apple Music (online) clone consisting of a music streaming plat
 
 ### 4) Artist Page (1/2 day)
 * Brief bio about artist
-* Shows top songs
+* Shows top songs (song should have play count column for this)
 * Albums in chronological order
 
 ### 5) Album Page (1/2 day)
