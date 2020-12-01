@@ -1,1 +1,3 @@
-Welcome to the Ori-Clone-Temp-Name wiki!
+Temp
+
+https://github.com/appacademy/bluebird/wiki
