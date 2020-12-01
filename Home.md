@@ -1,6 +1,7 @@
+> Appo Music Live
+
 ### Appo Music Design Documents
 
-> Appo Music Live
 * [MVP List](https://github.com/oriravid/Appo-Music/wiki/MVP-List)
 * Schema
 * Sample State
