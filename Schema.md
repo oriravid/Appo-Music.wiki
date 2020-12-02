@@ -16,7 +16,19 @@
 * index on **email**, unique: true
 * index on **session_token**, unique: true
 
-## UserSettings
+## UserSaves
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| user_id         | integer   | not null, indexed, foreign key         |
+| song_id         | integer   | not null, indexed, foreign key         |
+
+* **user_id** references **users**
+* **song_id** references **song**
+* index on [**:user_id**, **:song_id**], unique: true
+
+## UserSettings (Bonus)
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -29,18 +41,7 @@
 * **user_id** references **users**
 * index on **user_id**
 
-## UserSaves
 
-| column name     | data type | details                   |
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| user_id         | integer   | not null, indexed         |
-| shuffle         | boolean   | not null                  |
-| repeat          | boolean   | not null                  |
-| volume          | integer   | not null                  |
-
-* **user_id** references **users**
-* index on **user_id**
 
 
 https://www.tablesgenerator.com/markdown_tables
