@@ -48,12 +48,37 @@
 | ``id``              | integer   | not null, primary key     |
 | ``album_id``        | integer   | not null, indexed, foreign key  |
 | ``title``           | string    | not null, indexed         |
-| ``track_number``    | string    | not null
+| ``track_number``    | string    | not null                  |
 | ``play_count``      | integer   | not null                  |
 | ~song_url~          | ~string~  | ~not null~                |
 
 * ``album_id`` references ``album``
 * index on ``:album_id``
+* index on ``:title``
+
+## ``playlists``
+
+| column name         | data type | details                   |
+|---------------------|-----------|---------------------------|
+| ``id``              | integer   | not null, primary key     |
+| ``user_id``         | integer   | not null, indexed, foreign key         |
+| ``title``           | string    | not null, indexed         |
+| ~image_url~         | ~string~  | ~not null~                |
+
+* ``user_id`` references ``users``
+* index on ``:album_id``
+* index on ``:title``
+
+## ``playlist_songs``
+
+| column name         | data type | details                   |
+|---------------------|-----------|---------------------------|
+| ``id``              | integer   | not null, primary key     |
+| ``playlist_id``     | integer   | not null, indexed, foreign key         |
+| ``song_id``         | integer   | not null, indexed, foreign key         |
+
+* ``playlist_id`` references ``playlists``
+* ``song_id`` references ``songs``
 
 ## ``user_saves``
 
@@ -82,8 +107,3 @@
 * ``user_id`` references ``users``
 * index on ``user_id``
 * defaults: ``false, false, 100``
-
-
-
-
-https://www.tablesgenerator.com/markdown_tables
