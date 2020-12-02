@@ -34,11 +34,25 @@
 | ``artist_id``       | integer   | not null, indexed, foreign key  |
 | ``title``           | string    | not null, indexed         |
 | ``genre``           | string    | not null                  |
-| ``year``            | integer   | not null                  |
+| ``release_date``    | date      | not null                  |
+| ``description``     | string    | not null                  |
 | ~image_url~         | ~string~  | ~not null~                |
 
 * ``artist_id`` references ``artists``
 * index on ``[:artist_id, :title], unique: true``
+
+## ``Songs``
+
+| column name         | data type | details                   |
+|---------------------|-----------|---------------------------|
+| ``id``              | integer   | not null, primary key     |
+| ``album_id``        | integer   | not null, indexed, foreign key  |
+| ``title``           | string    | not null, indexed         |
+| ``play_count``      | integer   | not null                  |
+| ~song_url~          | ~string~  | ~not null~                |
+
+* ``album_id`` references ``album``
+* index on ``:album_id``
 
 ## ``user_saves``
 
