@@ -1,3 +1,5 @@
+## MVP List
+
 Appo Music is an Apple Music (online) clone consisting of a music streaming platform that allows users to search and save artists/albums/songs to their account library. 
 
 ### 1) Hosting on Heroku
