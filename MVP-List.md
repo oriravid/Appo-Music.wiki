@@ -7,9 +7,11 @@ Appo Music is an Apple Music (online) clone consisting of a music streaming plat
 * Users can sign in using a demo login
 * Users are unable to play or save music without logging in
 
-### 3) Advanced Search (2 days)
-* Users can search by artist, album, or song
-* Clicking a search result begins playback
+### 3) Music Player (2 days)
+* Song information
+* Playback controls (next, prev, play, pause, volume)
+* Playback settings (shuffle, repeat)
+* Playlist state (i.e. adding a song to the music player adds all next songs in album to the queue)
 
 ### 4) Artist Page (1/2 day)
 * Brief bio about artist
@@ -19,17 +21,15 @@ Appo Music is an Apple Music (online) clone consisting of a music streaming plat
 ### 5) Album Page (1/2 day)
 * Track listing
 
-### 6) Music Player (2 days)
-* Song information
-* Playback controls (next, prev, play, pause, volume)
-* Playback settings (shuffle, repeat)
-* Playlist state (i.e. adding a song to the music player adds all next songs in album to the queue)
-
-### 7) Create Playlists (1 day)
+### 6) Create Playlists (1 day)
 * Create – User can make any number of playlists
 * Read – Playlist display page, with same functionality as album display page
 * Update - Add/remove songs
 * Delete - Delete playlist
+
+### 7) Advanced Search (2 days)
+* Users can search by artist, album, or song
+* Clicking a search result begins playback
 
 ### 8) Production README (1/2 day)
 
