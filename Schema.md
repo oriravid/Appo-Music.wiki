@@ -41,7 +41,7 @@
 * ``artist_id`` references ``artists``
 * index on ``[:artist_id, :title], unique: true``
 
-## ``Songs``
+## ``songs``
 
 | column name         | data type | details                   |
 |---------------------|-----------|---------------------------|
