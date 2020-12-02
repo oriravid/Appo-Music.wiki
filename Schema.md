@@ -64,6 +64,8 @@
 | ``user_id``         | integer   | not null, indexed, foreign key         |
 | ``title``           | string    | not null, indexed         |
 | ~image_url~         | ~string~  | ~not null~                |
+| ``created_at``      | datetime  | not null                  |
+| ``updated_at``      | datetime  | not null                  |
 
 * ``user_id`` references ``users``
 * index on ``:album_id``
@@ -76,6 +78,8 @@
 | ``id``              | integer   | not null, primary key     |
 | ``playlist_id``     | integer   | not null, indexed, foreign key         |
 | ``song_id``         | integer   | not null, indexed, foreign key         |
+| ``created_at``      | datetime  | not null                  |
+| ``updated_at``      | datetime  | not null                  |
 
 * ``playlist_id`` references ``playlists``
 * ``song_id`` references ``songs``
