@@ -21,7 +21,7 @@
 |---------------------|-----------|---------------------------|
 | ``id``              | integer   | not null, primary key     |
 | ``name``            | string    | not null, indexed, unique |
-| ``bio``             | text      | not null                  |
+| ``bio``             | text      |                           |
 | ~image_url~         | ~string~  | ~not null~                |
 
 * index on ``name, unique: true``
@@ -35,7 +35,7 @@
 | ``title``           | string    | not null, indexed         |
 | ``genre``           | string    | not null                  |
 | ``release_date``    | date      | not null                  |
-| ``description``     | text      | not null                  |
+| ``description``     | text      |                           |
 | ~image_url~         | ~string~  | ~not null~                |
 
 * ``artist_id`` references ``artists``
