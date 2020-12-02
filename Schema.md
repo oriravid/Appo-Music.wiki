@@ -12,49 +12,47 @@
 | ``created_at``      | datetime  | not null                  |
 | ``updated_at``      | datetime  | not null                  |
 
-* index on ``**email, unique: true**``
-* index on ``**session_token, unique: true**``
+* index on ``email, unique: true``
+* index on ``session_token, unique: true``
 
-## Artists
+## artists
 
-| column name     | data type | details                   |
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| name            | string    | not null, indexed, unique |
-| bio             | string    | not null                  |
-| ~image_url~     | ~string~  | ~not null~                |
+| column name         | data type | details                   |
+|---------------------|-----------|---------------------------|
+| ``id``              | integer   | not null, primary key     |
+| ``name``            | string    | not null, indexed, unique |
+| ``bio``             | string    | not null                  |
+| ~image_url~         | ~string~  | ~not null~                |
 
+* index on ``name, unique: true``
 
-* index on **email**, unique: true
-* index on **session_token**, unique: true
+## user_saves
 
-## UserSaves
+| column name         | data type | details                   |
+|---------------------|-----------|---------------------------|
+| ``id``              | integer   | not null, primary key     |
+| ``user_id``         | integer   | not null, indexed, foreign key         |
+| ``song_id``         | integer   | not null, indexed, foreign key         |
+| ``created_at``      | datetime  | not null                  |
+| ``updated_at``      | datetime  | not null                  |
 
-| column name     | data type | details                   |
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| user_id         | integer   | not null, indexed, foreign key         |
-| song_id         | integer   | not null, indexed, foreign key         |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+* ``user_id`` references ``users``
+* ``song_id`` references ``songs``
+* index on ``[:user_id, :song_id], unique: true``
 
-* **user_id** references **users**
-* **song_id** references **songs**
-* index on [**:user_id**, **:song_id**], unique: true
+## user_settings (Bonus)
 
-## UserSettings (Bonus)
+| column name         | data type | details                   |
+|---------------------|-----------|---------------------------|
+| ``id``              | integer   | not null, primary key     |
+| ``user_id``         | integer   | not null, indexed, foreign_key         |
+| ``shuffle``         | boolean   | not null                  |
+| ``repeat``          | boolean   | not null                  |
+| ``volume``          | integer   | not null                  |
 
-| column name     | data type | details                   |
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| user_id         | integer   | not null, indexed, foreign_key         |
-| shuffle         | boolean   | not null                  |
-| repeat          | boolean   | not null                  |
-| volume          | integer   | not null                  |
-
-* **user_id** references **users**
-* index on **user_id**
-* defaults: **false, false, 100**
+* ``user_id`` references ``users``
+* index on ``user_id``
+* defaults: ``false, false, 100``
 
 
 
