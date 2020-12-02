@@ -6,12 +6,24 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | email           | string    | not null, indexed, unique |
-| first_name      | string    | not null                  |
-| last_name       | string    | not null                  |
+| name            | string    | not null                  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
+* index on **email**, unique: true
+* index on **session_token**, unique: true
+
+## Artists
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| name            | string    | not null, indexed, unique |
+| bio             | string    | not null                  |
+| ~image_url~     | ~string~  | ~not null~                |
+
 
 * index on **email**, unique: true
 * index on **session_token**, unique: true
@@ -27,7 +39,7 @@
 | updated_at      | datetime  | not null                  |
 
 * **user_id** references **users**
-* **song_id** references **song**
+* **song_id** references **songs**
 * index on [**:user_id**, **:song_id**], unique: true
 
 ## UserSettings (Bonus)
@@ -42,6 +54,7 @@
 
 * **user_id** references **users**
 * index on **user_id**
+* defaults: **false, false, 100**
 
 
 
