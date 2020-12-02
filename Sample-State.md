@@ -14,6 +14,7 @@
         name: "Rick Astley",
         bio: "With his rich baritone voice and memorable hooks, singer Rick Astley was a pop sensation in the late 1980s and, thanks to the internet prank known as “rickrolling,” a cultural phenomenon in the 2000s.",
       },
+    },
     albums: {
       1: {
         id: 1,
@@ -38,7 +39,6 @@
         user_id: "1",
         title: "Ori's Pool Party Bash Good Vibes Only Sometimes",
       },
-    },
     },
   },
   ui: {
