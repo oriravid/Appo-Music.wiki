@@ -48,6 +48,7 @@
 | ``id``              | integer   | not null, primary key     |
 | ``album_id``        | integer   | not null, indexed, foreign key  |
 | ``title``           | string    | not null, indexed         |
+| ``track_number``    | string    | not null
 | ``play_count``      | integer   | not null                  |
 | ~song_url~          | ~string~  | ~not null~                |
 
