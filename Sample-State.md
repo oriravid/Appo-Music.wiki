@@ -1,4 +1,4 @@
-### Home Page - Sample State
+# Home Page - Sample State
 
 ```javascript
 {
