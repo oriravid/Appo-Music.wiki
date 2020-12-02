@@ -15,7 +15,7 @@
 * index on ``email, unique: true``
 * index on ``session_token, unique: true``
 
-## artists
+## ``artists``
 
 | column name         | data type | details                   |
 |---------------------|-----------|---------------------------|
@@ -26,7 +26,7 @@
 
 * index on ``name, unique: true``
 
-## user_saves
+## ``user_saves``
 
 | column name         | data type | details                   |
 |---------------------|-----------|---------------------------|
@@ -40,7 +40,7 @@
 * ``song_id`` references ``songs``
 * index on ``[:user_id, :song_id], unique: true``
 
-## user_settings (Bonus)
+## ``user_settings`` (Bonus)
 
 | column name         | data type | details                   |
 |---------------------|-----------|---------------------------|
