@@ -26,6 +26,20 @@
 
 * index on ``name, unique: true``
 
+## ``albums``
+
+| column name         | data type | details                   |
+|---------------------|-----------|---------------------------|
+| ``id``              | integer   | not null, primary key     |
+| ``artist_id``       | integer   | not null, indexed, foreign key  |
+| ``title``           | string    | not null, indexed         |
+| ``genre``           | string    | not null                  |
+| ``year``            | integer   | not null                  |
+| ~image_url~         | ~string~  | ~not null~                |
+
+* ``artist_id`` references ``artists``
+* index on ``[:artist_id, :title], unique: true``
+
 ## ``user_saves``
 
 | column name         | data type | details                   |
