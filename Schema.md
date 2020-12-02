@@ -21,14 +21,26 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
+| user_id         | integer   | not null, indexed, foreign_key         |
+| shuffle         | boolean   | not null                  |
+| repeat          | boolean   | not null                  |
+| volume          | integer   | not null                  |
+
+* **user_id** references **users**
+* index on **user_id**
+
+## UserSaves
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
 | user_id         | integer   | not null, indexed         |
 | shuffle         | boolean   | not null                  |
 | repeat          | boolean   | not null                  |
 | volume          | integer   | not null                  |
 
 * **user_id** references **users**
-* index on user_id
-
+* index on **user_id**
 
 
 https://www.tablesgenerator.com/markdown_tables
