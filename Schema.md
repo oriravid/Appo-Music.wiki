@@ -68,7 +68,7 @@
 | ``updated_at``      | datetime  | not null                  |
 
 * ``user_id`` references ``users``
-* index on ``:album_id``
+* index on ``:user_id``
 * index on ``:title``
 
 ## ``playlist_songs``
