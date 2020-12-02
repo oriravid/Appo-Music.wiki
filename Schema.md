@@ -110,4 +110,4 @@
 
 * ``user_id`` references ``users``
 * index on ``user_id``
-* defaults: ``false, false, 100``
+* _defaults: ``false, false, 100``_
