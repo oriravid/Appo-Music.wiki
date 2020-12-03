@@ -22,7 +22,8 @@
 | ``id``              | integer   | not null, primary key     |
 | ``name``            | string    | not null, indexed, unique |
 | ``bio``             | text      |                           |
-| ~image_url~         | ~string~  | ~not null~                |
+| ``created_at``      | datetime  | not null                  |
+| ``updated_at``      | datetime  | not null                  |
 
 * index on ``name, unique: true``
 
@@ -36,7 +37,8 @@
 | ``genre``           | string    | not null                  |
 | ``release_date``    | date      | not null                  |
 | ``description``     | text      |                           |
-| ~image_url~         | ~string~  | ~not null~                |
+| ``created_at``      | datetime  | not null                  |
+| ``updated_at``      | datetime  | not null                  |
 
 * ``artist_id`` references ``artists``
 * index on ``[:artist_id, :title], unique: true``
@@ -50,7 +52,8 @@
 | ``title``           | string    | not null, indexed         |
 | ``track_number``    | string    | not null                  |
 | ``play_count``      | integer   | not null                  |
-| ~song_url~          | ~string~  | ~not null~                |
+| ``created_at``      | datetime  | not null                  |
+| ``updated_at``      | datetime  | not null                  |
 
 * ``album_id`` references ``album``
 * index on ``:album_id``
@@ -63,7 +66,6 @@
 | ``id``              | integer   | not null, primary key     |
 | ``user_id``         | integer   | not null, indexed, foreign key         |
 | ``title``           | string    | not null, indexed         |
-| ~image_url~         | ~string~  | ~not null~                |
 | ``created_at``      | datetime  | not null                  |
 | ``updated_at``      | datetime  | not null                  |
 
@@ -107,6 +109,8 @@
 | ``shuffle``         | boolean   | not null                  |
 | ``repeat``          | boolean   | not null                  |
 | ``volume``          | integer   | not null                  |
+| ``created_at``      | datetime  | not null                  |
+| ``updated_at``      | datetime  | not null                  |
 
 * ``user_id`` references ``users``
 * index on ``user_id``
