@@ -8,7 +8,7 @@
   * ``Music Player``
 
 * Exact match ``/``
-  * ``AlbumIndex``
+  * ``AlbumIndex`` – Show all albums sorted by release date
 
 * ``/albums``
   * ``AlbumIndex``
