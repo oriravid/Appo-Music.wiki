@@ -18,7 +18,7 @@
     albums: {
       1: {
         id: 1,
-        artist_id: "1",
+        artist_id: 1,
         title: "Astro Lounge",
         genre: "Alternative",
         release_date: "06/08/1999",
@@ -26,7 +26,7 @@
       },
       2: {
         id: 2,
-        artist_id: "2",
+        artist_id: 2,
         title: "Whenever You Need Somebody",
         genre: "Pop",
         release_date: "12/08/1987",
@@ -36,7 +36,7 @@
     playlists: {
       1: {
         id: 1,
-        user_id: "1",
+        user_id: 1,
         title: "Ori's Pool Party Bash Good Vibes Only Sometimes",
       },
     },
