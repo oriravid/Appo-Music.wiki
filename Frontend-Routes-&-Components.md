@@ -11,7 +11,7 @@
   * ``AlbumIndex`` – Show all albums sorted by release date
 
 * ``/albums``
-  * ``AlbumIndex``
+  * ``AlbumIndex`` – Show all albums sorted by release date
 
 * ``/albums/:albumId``
   * ``AlbumShow``
