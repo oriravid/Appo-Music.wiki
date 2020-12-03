@@ -3,7 +3,6 @@
 * All routes matching ``/``
   * ``Sidebar``
     * ``Search``
-    * ``Library``
     * ``Playlists``
   * ``Music Player``
 
