@@ -7,6 +7,7 @@
     * **``Playlists``**
   * ``Music Player``
 * Exact match ``/``
+  * **``Log In/Create User``**
   * ``Browse``
 * ``/library/recently-added``
   * ``RecentlyAdded``
