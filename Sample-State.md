@@ -32,7 +32,37 @@
         release_date: "12/08/1987",
         description: "Whenever You Need Somebody is the debut studio album by English singer Rick Astley. It was released on 16 November 1987 on RCA Records.",
         },
-    },
+      },
+    songs: {
+      1: {
+        id: 1,
+        album_id: 1,
+        title: "Who's There",
+        track_number: 1,
+        play_count: 129,
+      },
+      2: {
+        id: 2,
+        album_id: 1,
+        title: "Diggin' Your Scene",
+        track_number: 2,
+        play_count: 43,
+        },
+      3: {
+        id: 3,
+        album_id: 2,
+        title: "Never Gonna Give You Up",
+        track_number: 1,
+        play_count: 412231321,
+      },
+      4: {
+        id: 4,
+        album_id: 2,
+        title: "Whenever You Need Somebody",
+        track_number: 2,
+        play_count: 26,
+        },
+      },
     playlists: {
       1: {
         id: 1,
