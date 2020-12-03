@@ -4,7 +4,7 @@
   * ``Redirect to browse``
 * ``/browse``
   * ``Sidebar``
-    * ``**Library**``
+    * **``Library``**
     * ``**Playlists**``
 
 
