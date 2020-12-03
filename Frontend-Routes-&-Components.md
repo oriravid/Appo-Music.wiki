@@ -1,11 +1,15 @@
 # Frontend Routes
 
-* ``/``
-  * ``Redirect to browse``
-* ``/browse``
+* All routes matching ``/``
   * ``Sidebar``
+    * ``Search``
     * **``Library``**
-    * ``**Playlists**``
+    * **``Playlists``**
+  * ``Music Player``
+* Exact match ``/``
+  * ``Browse``
+
+
 
 
 
