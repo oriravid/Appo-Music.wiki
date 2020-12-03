@@ -1,28 +1,40 @@
 # Frontend Routes
 
-**bold denotes logged in only components**
-
 * All routes matching ``/``
   * ``Sidebar``
     * ``Search``
-    * **``Library``**
-    * **``Playlists``**
+    * ``Library``
+    * ``Playlists``
   * ``Music Player``
+
 * Exact match ``/``
-  * ``Browse``
+  * ``AlbumIndex``
+
+* ``/albums``
+  * ``AlbumIndex``
+
+* ``/albums/:albumId``
+  * ``AlbumShow``
+
 * ``/library/recently-added``
-  * ``RecentlyAdded``
+  * ``AlbumIndex`` – show only albums in which current user has a saved song, sorted by save create_date
+
 * ``/library/artists``
-  * ``Artists``
+  * ``ArtistIndex`` – show only artists in which current user has a saved song
+
 * ``/library/albums``
-  * ``Albums``
+  * ``AlbumsIndex`` – show only albums in which current user has a saved song
+
 * ``/library/songs``
-  * ``Songs``
+  * ``SongsIndex`` – show only songs in which current user has a saved song
+
 * ``/library/playlists/new``
   * ``PlaylistForm``
-* ``/library/playlists/:playlistID/edit``
+
+* ``/library/playlists/:playlistId/edit``
   * ``PlaylistForm``
-* ``/library/playlists/:playListID``
+
+* ``/library/playlists/:playListId``
   * ``PlaylistShow``
 
 
