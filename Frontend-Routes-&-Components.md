@@ -16,17 +16,8 @@
 * ``/albums/:albumId``
   * ``AlbumShow``
 
-* ``/library/recently-added``
+* ``/library/``
   * ``AlbumIndex`` – show only albums in which current user has a saved song, sorted by save create_date
-
-* ``/library/artists``
-  * ``ArtistIndex`` – show only artists in which current user has a saved song
-
-* ``/library/albums``
-  * ``AlbumsIndex`` – show only albums in which current user has a saved song
-
-* ``/library/songs``
-  * ``SongsIndex`` – show only songs in which current user has a saved song
 
 * ``/library/playlists/new``
   * ``PlaylistForm``
