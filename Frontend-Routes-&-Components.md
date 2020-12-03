@@ -1,5 +1,7 @@
 # Frontend Routes
 
+**bold denotes logged in only components**
+
 * All routes matching ``/``
   * ``Sidebar``
     * ``Search``
@@ -16,6 +18,12 @@
   * ``Albums``
 * ``/library/songs``
   * ``Songs``
+* ``/library/playlists/new``
+  * ``PlaylistForm``
+* ``/library/playlists/:playlistID/edit``
+  * ``PlaylistForm``
+* ``/library/playlists/:playListID``
+  * ``PlaylistShow``
 
 
 
