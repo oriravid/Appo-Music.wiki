@@ -2,7 +2,10 @@
 
 ## HTML
 
-* ``GET`` / ``StaticPagesController#root``
+* ``GET`` ``/`` ``StaticPagesController#root``
 
 ## ``users``
+
+* ``GET`` ``/api/users``
+** Returns
 
