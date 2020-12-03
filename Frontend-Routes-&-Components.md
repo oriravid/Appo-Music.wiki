@@ -7,10 +7,7 @@
     * ``Playlists``
   * ``Music Player``
 
-* Exact match ``/``
-  * ``AlbumIndex`` – Show all albums sorted by release date
-
-* ``/albums``
+* ``/`` redirects to ``/albums``
   * ``AlbumIndex`` – Show all albums sorted by release date
 
 * ``/albums/:albumId``
