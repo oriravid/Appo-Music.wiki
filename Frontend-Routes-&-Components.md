@@ -1,7 +1,12 @@
 # Frontend Routes
 
 * ``/``
-  * ``Home``
+  * ``Redirect to browse``
+* ``/browse``
+  * ``Sidebar``
+    * ``**Library**``
+    * ``**Playlists**``
+
 
 
 
