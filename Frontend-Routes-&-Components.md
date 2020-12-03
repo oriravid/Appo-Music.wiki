@@ -1,1 +1,10 @@
-Coming soon
+# Frontend Routes
+
+* ``/``
+     * ``Home``
+
+
+
+
+
+
