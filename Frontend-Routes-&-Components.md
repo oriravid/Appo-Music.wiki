@@ -6,6 +6,12 @@
     * ``Playlists``
   * ``Music Player``
 
+* ``/login``
+  *SessionForm
+
+* ``/signup``
+  *SessionForm
+
 * ``/`` redirects to ``/albums``
   * ``AlbumIndex`` – Show all albums sorted by release date
 
