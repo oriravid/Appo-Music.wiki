@@ -36,6 +36,11 @@
 * ``PATCH`` ``/api/playlists/:id`` – add/remove song from playlist, change playlist title
 * ``DELETE`` ``/api/playlists/:id`` – delete playlist
 
+## ``playlist_songs``
+
+* ``POST`` ``/api/playlist_songs`` – add song to playlist
+* ``DELETE`` ``/api/playlist_songs/:id`` – remove song from playlist
+
 ## ``user_saves``
 
 * ``POST`` ``/api/user_saves`` – save a song
