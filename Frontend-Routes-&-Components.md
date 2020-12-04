@@ -6,7 +6,7 @@
     * ``Playlists``
   * ``Music Player``
 
-* ``/login``
+* ``/signin``
   * ``SessionForm``
 
 * ``/signup``
