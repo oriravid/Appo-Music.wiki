@@ -31,7 +31,7 @@
 ## ``playlists``
 
 * ``POST`` ``/api/playlists`` – creates a playlist
-* ``GET`` ``/api/playlists`` – retrieves current user's playlist ids and titles
+* ``GET`` ``/api/:user_id/playlists`` – retrieves current user's playlists
 * ``GET`` ``/api/playlists/:id`` – retrieves all songs in the playlists via association (playlist_songs)
 * ``PATCH`` ``/api/playlists/:id`` – add/remove song from playlist, change playlist title
 * ``DELETE`` ``/api/playlists/:id`` – delete playlist
