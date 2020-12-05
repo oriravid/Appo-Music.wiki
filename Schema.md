@@ -42,7 +42,7 @@
 * ``artist_id`` references ``artists``
 * index on ``[:artist_id, :title], unique: true``
 
-## ``songs``
+## ``tracks``
 
 | column name         | data type | details                   |
 |---------------------|-----------|---------------------------|
@@ -72,18 +72,18 @@
 * index on ``:user_id``
 * index on ``:title``
 
-## ``playlist_songs``
+## ``playlist_tracks``
 
 | column name         | data type | details                   |
 |---------------------|-----------|---------------------------|
 | ``id``              | integer   | not null, primary key     |
 | ``playlist_id``     | integer   | not null, indexed, foreign key         |
-| ``song_id``         | integer   | not null, indexed, foreign key         |
+| ``track_id``        | integer   | not null, indexed, foreign key         |
 | ``created_at``      | datetime  | not null                  |
 | ``updated_at``      | datetime  | not null                  |
 
 * ``playlist_id`` references ``playlists``
-* ``song_id`` references ``songs``
+* ``track_id`` references ``tracks``
 
 ## ``user_saves``
 
@@ -91,13 +91,13 @@
 |---------------------|-----------|---------------------------|
 | ``id``              | integer   | not null, primary key     |
 | ``user_id``         | integer   | not null, indexed, foreign key         |
-| ``song_id``         | integer   | not null, indexed, foreign key         |
+| ``track_id``         | integer   | not null, indexed, foreign key         |
 | ``created_at``      | datetime  | not null                  |
 | ``updated_at``      | datetime  | not null                  |
 
 * ``user_id`` references ``users``
-* ``song_id`` references ``songs``
-* index on ``[:user_id, :song_id], unique: true``
+* ``track_id`` references ``tracks``
+* index on ``[:user_id, :track_id], unique: true``
 
 ## ``user_settings`` (Bonus)
 
