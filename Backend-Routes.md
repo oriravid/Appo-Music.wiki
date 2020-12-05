@@ -23,28 +23,28 @@
 * ``GET`` ``/api/albums`` – retrieves relevant album data
 * ``GET`` ``/api/albums/:id`` – retrieve single album data 
 
-## ``songs``
+## ``tracks``
 
-* ``GET`` ``/api/songs`` – retrieves relevant song data
-* ``GET`` ``/api/songs/:id`` – retrieve single song data 
+* ``GET`` ``/api/tracks`` – retrieves relevant track data
+* ``GET`` ``/api/tracks/:id`` – retrieve single track data 
 
 ## ``playlists``
 
 * ``POST`` ``/api/playlists`` – creates a playlist
 * ``GET`` ``/api/:user_id/playlists`` – retrieves current user's playlists
-* ``GET`` ``/api/playlists/:id`` – retrieves all songs in the playlists via association (playlist_songs)
-* ``PATCH`` ``/api/playlists/:id`` – add/remove song from playlist, change playlist title
+* ``GET`` ``/api/playlists/:id`` – retrieves all tracks in the playlists via association (playlist_tracks)
+* ``PATCH`` ``/api/playlists/:id`` – add/remove track from playlist, change playlist title
 * ``DELETE`` ``/api/playlists/:id`` – delete playlist
 
-## ``playlist_songs``
+## ``playlist_tracks``
 
-* ``POST`` ``/api/playlist_songs`` – add song to playlist
-* ``DELETE`` ``/api/playlist_songs/:id`` – remove song from playlist
+* ``POST`` ``/api/playlist_tracks`` – add track to playlist
+* ``DELETE`` ``/api/playlist_tacks/:id`` – remove track from playlist
 
 ## ``user_saves``
 
-* ``POST`` ``/api/user_saves`` – save a song
-* ``DELETE`` ``/api/user_saves/:id`` – unsave a song
+* ``POST`` ``/api/user_saves`` – save a track
+* ``DELETE`` ``/api/user_saves/:id`` – unsave a track
 
 
 
