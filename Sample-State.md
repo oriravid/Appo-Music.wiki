@@ -73,6 +73,7 @@
   },
   ui: {
     loading: true/false,
+    modal: null,
   },
   errors: {
     session: ["Invalid Credentials"],
