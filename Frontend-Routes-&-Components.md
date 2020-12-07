@@ -1,16 +1,12 @@
 # Frontend Routes
 
 * All routes matching ``/``
-  * ``Sidebar``
+  * ``Nav``
     * ``Search``
     * ``Playlists``
-  * ``Music Player``
-
-* ``/signin``
-  * ``SessionForm``
-
-* ``/signup``
-  * ``SessionForm``
+  * ``Main``
+    * ``Music Player``
+    * ``Content``
 
 * ``/`` redirects to ``/albums``
   * ``AlbumIndex`` – Show all albums sorted by release date
