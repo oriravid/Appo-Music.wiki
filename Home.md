@@ -1,6 +1,6 @@
 Welcome to Appo Music! 
 
-> Appo Music Live
+> [Appo Music Live](https://appo-music.herokuapp.com/)
 
 ### Appo Music Design Documents
 
