@@ -71,9 +71,21 @@
       },
     },
   },
+  music: {
+    currentTrack: null,
+    index: 0,
+    loop: false,
+    on: false,
+    playedIndecies: [],
+    playing: false,
+    queue: [],
+    shuffle: false,
+  },
   ui: {
-    loading: true/false,
-    modal: null,
+    modal: { 
+      modal: "signin", 
+      data: undefined
+    },
   },
   errors: {
     session: ["Invalid Credentials"],
