@@ -13,7 +13,7 @@ Appo Music is an Apple Music (online) clone consisting of a music streaming plat
 * Song information
 * Playback controls (next, prev, play, pause, volume)
 * Playback settings (shuffle, repeat)
-* Playlist state (i.e. adding a song to the music player adds all next songs in album to the queue)
+* Queue store state (i.e. adding a song to the music player adds all next songs in album to the queue)
 
 ### 4) Artist Page (1/2 day)
 * Brief bio about artist
