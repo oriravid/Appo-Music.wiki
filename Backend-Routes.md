@@ -25,8 +25,7 @@
 
 ## ``tracks``
 
-* ``GET`` ``/api/tracks`` – retrieves relevant track data
-* ``GET`` ``/api/tracks/:id`` – retrieve single track data 
+* ``PATCH`` ``/api/tracks/:id`` – Increases track play count by 1
 
 ## ``playlists``
 
