@@ -13,15 +13,14 @@
 * ``POST`` ``/api/session`` – log in
 * ``DELETE`` ``/api/session`` – log out
 
-## ``artists``
-
-* ``GET`` ``/api/artists`` – retrieves relevant artist data
-* ``GET`` ``/api/artists/:id`` – retrieve single artist data 
-
 ## ``albums``
 
-* ``GET`` ``/api/albums`` – retrieves relevant album data
-* ``GET`` ``/api/albums/:id`` – retrieve single album data 
+* ``GET`` ``/api/albums`` – retrieves all albums
+* ``GET`` ``/api/albums/:id`` – retrieve single album data, along with artist info
+
+## ``artists``
+
+* ``GET`` ``/api/artists/:id`` – retrieve single artist data, albums, and tracks
 
 ## ``tracks``
 
