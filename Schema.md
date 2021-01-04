@@ -99,7 +99,7 @@
 * ``track_id`` references ``tracks``
 * index on ``[:user_id, :track_id], unique: true``
 
-## ``user_settings`` (Bonus)
+## ``user_settings``
 
 | column name         | data type | details                   |
 |---------------------|-----------|---------------------------|
