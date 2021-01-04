@@ -107,10 +107,9 @@
 | ``user_id``         | integer   | not null, indexed, foreign_key         |
 | ``shuffle``         | boolean   | not null                  |
 | ``repeat``          | boolean   | not null                  |
-| ``volume``          | integer   | not null                  |
 | ``created_at``      | datetime  | not null                  |
 | ``updated_at``      | datetime  | not null                  |
 
 * ``user_id`` references ``users``
 * index on ``user_id``
-* _defaults: ``false, false, 100``_
+* _defaults: ``false, false``_
