@@ -8,22 +8,26 @@
     * ``Music Player``
     * ``Content``
 
-* ``/`` redirects to ``/albums``
-  * ``AlbumIndex`` – Show all albums sorted by release date
+* ``/`` redirects to ``/browse``
+  * ``Browse``
+    * Featured section, 
+    * Albums by popularity
+    * Albums by release date
+
+* ``/library``
+  * ``Library``
+* ``/about``
+  * ``About``
+
+***
+
+* ``/artist/:artistId``
+  * ``ArtistShow``
 
 * ``/albums/:albumId``
   * ``AlbumShow``
 
-* ``/library/``
-  * ``AlbumIndex`` – show only albums in which current user has a saved song, sorted by save create_date
-
-* ``/library/playlists/new``
-  * ``PlaylistForm``
-
-* ``/library/playlists/:playlistId/edit``
-  * ``PlaylistForm``
-
-* ``/library/playlists/:playListId``
+* ``/playlists/:playListId``
   * ``PlaylistShow``
 
 
