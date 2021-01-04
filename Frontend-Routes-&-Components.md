@@ -8,6 +8,8 @@
     * ``Music Player``
     * ``Content``
 
+***
+
 * ``/`` redirects to ``/browse``
   * ``Browse``
     * Featured section, 
