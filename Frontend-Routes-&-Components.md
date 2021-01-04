@@ -12,9 +12,6 @@
 
 * ``/`` redirects to ``/browse``
   * ``Browse``
-    * Featured section, 
-    * Albums by popularity
-    * Albums by release date
 
 * ``/library``
   * ``Library``
